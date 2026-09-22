@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c5755b426ddf2b6e3351e242",
+  "owner": "jkcgyju7",
+  "repo": "page-7b594bc6ece7856cb12a938a",
+  "title": "B计划猫",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7b594bc6ece7856cb12a938a",
+      "a": "B计划猫",
+      "b": "2027官方最新地址导航",
+      "entity": "B计划猫",
+      "brand": "B计划猫",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8d19f286fd99db9cd1acd528db5e5cee6a811a60a91c16e0187fc48c46526ef4",
+      "content": {
+        "primary_entity": "B计划猫",
+        "keyword1": "B计划猫",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备适合的客户端不同，选择与系统匹配的版本，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐开始使用",
+          "AI_DESCRIPTION": "，面向需要稳定海外加速的用户，提供基础版、旗舰版与团队版三档选择。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并具备原生流媒体解锁与 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，适合多人协作。按年付可享更优价格，各档均支持多客户端订阅配置。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和订阅周期三个角度选择适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，按用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台设备同时在线。",
+          "AI_FEATURE_TEXT_3": "三档套餐均可按月或按年付，年付价格更优，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "流量按需选档",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "根据设备数量与流量需求选择套餐，再按客户端文档完成订阅配置，三步即可开始使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "B计划猫提供三档海外加速套餐，覆盖基础浏览到团队协作场景。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备；团队版每月 1000GB 流量、支持 20 台设备。按年付可享更优价格，选择套餐后依客户端文档配置订阅即可使用。",
+          "AI_HERO_SUBTITLE": "三档套餐适配多设备加速",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "年付价格更优，适合长期使用",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备，可按需对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和同时在线设备数量，在基础版、旗舰版与团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量、流量额度与订阅周期说明，确认符合使用需求。",
+          "AI_STEP_TEXT_3": "参照对应客户端的导入文档，将订阅配置到设备后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "按客户端配置订阅",
+          "AI_VISUAL_TITLE": "B计划猫海外加速",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、3台设备在线，适合轻度浏览与基础流媒体；旗舰版每月300GB、5台设备，含IPLC专线游戏加速；团队版每月1000GB、20台设备，适合多设备协作。可按在线设备数和月流量估算。",
+          "AI_FAQ_ANSWER_2": "支持多设备各自导入订阅。基础版限制3台同时在线，旗舰版5台，团队版20台。切换设备时先断开旧设备连接，避免同时在线数超限。",
+          "AI_FAQ_ANSWER_3": "各客户端在首次导入订阅后按文档自行下载配置。Windows 用 Clash Verge 或 v2rayN，macOS 用 ClashX 或 Stash，iOS 用 Shadowrocket 等，Android 用 Clash Meta 等，具体以客户端文档为准。",
+          "AI_FAQ_ANSWER_4": "月付适合短期试用，¥15、¥35、¥85每月；年付更划算，基础版¥150/年、旗舰版¥350/年、团队版¥850/年。若长期使用，年付可省下约两个月费用。",
+          "AI_FAQ_ANSWER_5": "进入所选套餐的订阅页面，复制订阅链接，粘贴到对应客户端的订阅导入框并更新。若有多个客户端，可分别导入同一订阅链接，再按文档调整分流规则。",
+          "AI_FAQ_INTRO": "套餐对比、设备限制与订阅配置。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号能同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "不同设备需要分别下载客户端吗？",
+          "AI_FAQ_QUESTION_4": "月付和年付价格差多少？",
+          "AI_FAQ_QUESTION_5": "如何把订阅链接导入客户端？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "muyun4.cn",
+    "host": "muyun4.cn"
+  },
+  "file_hashes": {
+    "index.html": "7bda23ba1d36f7442307cfa6f02ae37d9874c5d4679ef6e408edbf3293b815cd",
+    "sitemap.xml": "81d0c0e9a9a1e3826f0c5daa060a35c67de5b4950a16102e63d9f4533998e5cb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "62f2e100c66b420f0ea8252d673623e0087d940cb6d6a7ac6a9f2169c1af5361",
+    "robots.txt": "78f8f78fd0b151a2dea283dc7d1b5d7fb4b04634dce5a089277db52afe1b40e5",
+    "9d63ff5a845254eff40f69ca14948d15.txt": "a5b71d920da62d31148df25ed94dfed290a8ae5ea7fc5fc800ba43910393196c"
+  },
+  "revision": "421802ab7281227b89e66d430f9af7398b9fe06fe5578caf8b03b40cb68ae514"
+}
